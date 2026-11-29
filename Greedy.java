@@ -4,10 +4,10 @@ public class Greedy {
     public static void main(String args[]) {
         // Activity selection problem
         int start[] = {1, 3, 0, 5, 8, 5};
-        int end[] = {2, 4, 6, 7, 9, 9};
+        // int end[] = {2, 4, 6, 7, 9, 9};
 
         // endtime basis sort
-        int maxAct = 0;
+        // int maxAct = 0;
         // ArrayList<Integer> ans = new ArrayList<>();
 
         // 1st activity
