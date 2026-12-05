@@ -8,20 +8,20 @@ public class Greedy {
 
         // endtime basis sort
         int maxAct = 0;
-        // ArrayList<Integer> ans = new ArrayList<>();
+        ArrayList<Integer> ans = new ArrayList<>();
 
         // 1st activity
-        // maxAct = 1;
-        // ans.add(0);
+        maxAct = 1;
+        ans.add(0);
 
         // int lastEnd = end[0];
-        // for(int i=0; i<end.length; i++) {
-        //     if(start[i] >= lastEnd) {
-        //         maxAct++;
-        //         lastEnd = end[i];
-        //         ans.add(i);
-        //     }
-        // }
+        for(int i=0; i<end.length; i++) {
+            if(start[i] >= lastEnd) {
+                maxAct++;
+                lastEnd = end[i];
+                ans.add(i);
+            }
+        }
 
         // System.out.println("max activity = " +maxAct);
         
