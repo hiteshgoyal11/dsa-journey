@@ -8,7 +8,7 @@ public class Greedy {
 
         // endtime basis sort
         int maxAct = 0;
-        ArrayList<Integer> ans = new ArrayList<>();
+        // ArrayList<Integer> ans = new ArrayList<>();
 
         // 1st activity
         // maxAct = 1;
