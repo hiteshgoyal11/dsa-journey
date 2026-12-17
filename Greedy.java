@@ -1,4 +1,4 @@
-// import java.util.ArrayList;
+import java.util.ArrayList;
 
 public class Greedy {
     public static void main(String args[]) {
@@ -15,13 +15,13 @@ public class Greedy {
         ans.add(0);
 
         int lastEnd = end[0];
-        // for(int i=0; i<end.length; i++) {
-        //     if(start[i] >= lastEnd) {
-        //         maxAct++;
-        //         lastEnd = end[i];
-        //         ans.add(i);
-        //     }
-        // }
+        for(int i=0; i<end.length; i++) {
+            if(start[i] >= lastEnd) {
+                maxAct++;
+                lastEnd = end[i];
+                ans.add(i);
+            }
+        }
 
         // System.out.println("max activity = " +maxAct);
         
