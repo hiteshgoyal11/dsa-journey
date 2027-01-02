@@ -1,4 +1,4 @@
-import java.lang.Math;
+// import java.lang.Math;
 public class DsaCllgBasics {
     // 1. Reapeatedly adds digits until a single digit is obtained
     // public static int addDigits(int num) {
@@ -179,7 +179,6 @@ public class DsaCllgBasics {
     // 13.
     public static void LargestDigit(int num) {
         int min = Integer.MIN_VALUE;
-        int largest = 0;
         while(num > 0) {
             int digit = num % 10;
             if(min <= digit) {
